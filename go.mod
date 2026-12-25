@@ -3,7 +3,7 @@ module github.com/sunshineplan/progressbar
 go 1.26.0
 
 require (
-	github.com/mattn/go-runewidth v0.0.33
+	github.com/mattn/go-runewidth v0.0.34
 	github.com/sunshineplan/utils v0.1.86
 	golang.org/x/sys v0.51.0
 )
